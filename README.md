@@ -1,5 +1,7 @@
 # Simple FastAPI + MCP + Gemini CLI Demo
 
+Video
+https://drive.google.com/file/d/1Eu4Cm78XYP3vP1GNpWaKmjtq1DgRHtqV/view?usp=sharing
 A minimal example showing FastAPI integration with MCP (Model Context Protocol) for Gemini CLI.
 
 ## Files
@@ -55,4 +57,5 @@ The `say_hello` tool should return:
 {
   "message": "Hello World"
 }
+
 ```
